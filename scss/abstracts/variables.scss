@@ -2,10 +2,18 @@
 // IDENTIDAD VISUAL - S.I.S.BA.
 // ========================================
 
+// IDENTIDAD VISUAL - S.I.S.BA.
+
 // Colores institucionales
-$color-primary: #1d3557;
-$color-secondary: #457b9d;
-$color-accent: #e9a23b;
+$color-orange: #F28C28;
+$color-violet: #70439A;
+$color-gold: #D4AF37;
+$color-blue: #3977A8;
+
+// Colores principales del sitio
+$color-primary: $color-blue;
+$color-secondary: $color-violet;
+$color-accent: $color-orange;
 
 // Colores neutros
 $color-white: #ffffff;

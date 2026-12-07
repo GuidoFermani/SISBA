@@ -13,18 +13,20 @@
 @use 'layout/navigation';
 @use 'layout/footer';
 @use 'layout/grid';
+@use 'layout/sidebar';
 
 // COMPONENTS
 @use 'components/buttons';
 @use 'components/cards';
 @use 'components/forms';
-
+@use 'components/whatsapp';
 // PAGES
 @use 'pages/home';
 @use 'pages/about';
 @use 'pages/programs';
 @use 'pages/join';
 @use 'pages/contact';
+@use 'pages/equipo';
 
 // RESPONSIVE
 @use 'responsive/tablet';

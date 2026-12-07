@@ -1,0 +1,60 @@
+
+.home-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+
+  .home-content {
+    min-width: 0;
+  }
+
+  .sidebar {
+    padding: 25px 15px;
+    background-color: #f4f5f7;
+    border-radius: 12px;
+    align-self: start;
+    position: static;
+    text-align: center;
+
+    h3 {
+      color: #3977A8;
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .sidebar-sponsor {
+      margin-bottom: 20px;
+
+      img {
+        display: block;
+        width: 100%;
+        max-width: 260px;
+        height: 420px;
+        margin: 0 auto;
+        object-fit: contain;
+        border-radius: 8px;
+        transition: transform 0.3s ease;
+
+        &:hover {
+          transform: scale(1.02);
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .home-layout {
+    grid-template-columns: 1fr;
+
+    .sidebar {
+      position: static;
+      max-width: 350px;
+      width: 100%;
+      margin: 0 auto;
+    }
+  }
+}
