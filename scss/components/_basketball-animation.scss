@@ -1,0 +1,54 @@
+.basketball-animation {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+
+  &__background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__ball {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    z-index: 2;
+    bottom: 10px;
+    left: 0;
+    animation: pelota-en-movimiento 5s linear infinite;
+  }
+}
+
+@keyframes pelota-en-movimiento {
+  0% {
+    left: -90px;
+    bottom: 10px;
+    transform: rotate(0deg);
+  }
+
+  25% {
+    bottom: 100px;
+  }
+
+  50% {
+    bottom: 10px;
+    transform: rotate(360deg);
+  }
+
+  75% {
+    bottom: 100px;
+  }
+
+  100% {
+    left: calc(100% + 90px);
+    bottom: 10px;
+    transform: rotate(720deg);
+  }
+}

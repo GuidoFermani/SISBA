@@ -2,9 +2,14 @@
 @use '../abstracts/mixins' as m;
 
 body {
-  background-color: v.$color-white;
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    #f4edf9 45%,
+    #70439A 100%
+  );
   color: v.$color-black;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .container {

@@ -1,8 +1,8 @@
 @use '../abstracts/variables' as v;
 
 .footer {
-  background-color: v.$color-primary;
-  color: v.$color-white;
+  background-color: #70439A;
+  color: #ffffff;
   padding: 35px 0 20px;
 
   &__container {
@@ -18,9 +18,25 @@
   &__copyright {
     font-size: v.$font-size-sm;
     line-height: 1.6;
-    color: rgba(255, 255, 255, 0.85);
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  h2,
+  h3 {
+    color: #D4AF37;
+  }
+
+  a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: #D4AF37;
+    }
   }
 }
+
 .footer-contacto {
   display: flex;
   flex-direction: column;
@@ -33,11 +49,12 @@
     transition: color 0.3s ease;
 
     &:hover {
-      color: #F28C28;
+      color: #D4AF37;
     }
   }
 
   i {
     margin-right: 8px;
+    color: #D4AF37;
   }
 }
