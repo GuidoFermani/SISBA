@@ -623,7 +623,7 @@ p {
 }
 .equipo {
   padding: 70px 0;
-  background-color: #f4f5f7;
+  background-color: transparent;
 }
 .equipo .section-title {
   text-align: center;
@@ -634,7 +634,7 @@ p {
   margin-bottom: 10px;
 }
 .equipo .section-title p {
-  color: #777777;
+  color: #000000;
 }
 .equipo .equipo-grid {
   display: grid;
@@ -644,7 +644,7 @@ p {
   margin: 0 auto;
 }
 .equipo .equipo-card {
-  background-color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.85);
   border-radius: 16px;
   padding: 35px 20px;
   text-align: center;
@@ -655,12 +655,12 @@ p {
   transform: translateY(-6px);
 }
 .equipo .equipo-card h3 {
-  color: #3977A8;
+  color: #D4AF37;
   font-size: 1.2rem;
   margin-bottom: 10px;
 }
 .equipo .equipo-card span {
-  color: #777777;
+  color: #000000;
   font-size: 0.95rem;
 }
 
@@ -668,6 +668,97 @@ p {
   .equipo .equipo-grid {
     grid-template-columns: 1fr;
     max-width: 400px;
+  }
+}
+.historia {
+  padding: 70px 0;
+  background: transparent;
+}
+.historia h1 {
+  color: #000000;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.historia h2 {
+  color: #D4AF37;
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 25px;
+}
+.historia p {
+  max-width: 950px;
+  margin: 0 auto 18px;
+  line-height: 1.8;
+  color: #333333;
+  font-size: 1.05rem;
+  text-align: justify;
+}
+
+.fundador {
+  padding: 70px 0;
+  background: transparent;
+}
+.fundador h2 {
+  color: #000000;
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+.fundador__contenido {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.fundador__imagen img {
+  width: 100%;
+  max-width: 350px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+.fundador__texto h3 {
+  color: #D4AF37;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+.fundador__texto p {
+  color: #333333;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.proposito {
+  padding: 70px 0;
+  background: transparent;
+}
+.proposito h2 {
+  color: #000000;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.proposito p {
+  max-width: 950px;
+  margin: 0 auto 18px;
+  color: #333333;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .fundador__contenido {
+    grid-template-columns: 1fr;
+  }
+  .fundador__imagen {
+    text-align: center;
+  }
+  .fundador__imagen img {
+    height: 320px;
   }
 }
 @media (max-width: 992px) {
