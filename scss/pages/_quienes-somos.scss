@@ -1,0 +1,376 @@
+
+@use '../abstracts/variables' as v;
+
+// COLORES INSTITUCIONALES
+$violeta: #70439A;
+$dorado: #D4AF37;
+$blanco: #ffffff;
+$texto: #444444;
+
+// ETIQUETAS DE SECCIÓN
+.seccion-etiqueta {
+  display: inline-block;
+  color: $violeta;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+// PRESENTACIÓN
+.quienes-presentacion {
+  padding: 65px 20px 55px;
+  text-align: center;
+  background: transparent;
+
+  &__etiqueta {
+    color: $violeta;
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+  }
+
+  h1 {
+    color: $violeta;
+    font-size: 2.8rem;
+    margin: 15px 0;
+  }
+
+  p {
+    max-width: 750px;
+    margin: 15px auto 0;
+    color: $texto;
+    line-height: 1.8;
+  }
+
+  &__destacado {
+    color: $violeta !important;
+    font-size: 1.4rem;
+    font-weight: 700;
+  }
+}
+
+// HISTORIA
+.historia {
+  padding: 55px 20px;
+  background: rgba(255, 255, 255, 0.65);
+
+  &__contenido {
+    max-width: 950px;
+  }
+
+  &__texto {
+    h2 {
+      color: $violeta;
+      font-size: 2.1rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: $texto;
+      font-size: 1rem;
+      line-height: 1.9;
+      margin-bottom: 18px;
+    }
+  }
+}
+
+// FUNDADOR
+.fundador {
+  padding: 65px 20px;
+  background: transparent;
+
+  &__encabezado {
+    text-align: center;
+    margin-bottom: 35px;
+
+    h2 {
+      color: $violeta;
+      font-size: 2.1rem;
+    }
+  }
+
+  &__contenido {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 40px;
+    align-items: center;
+    background: $blanco;
+    padding: 30px;
+    border-radius: 18px;
+    border-bottom: 4px solid $dorado;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  &__imagen {
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f4edf9;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+  }
+
+  &__texto {
+    h3 {
+      color: $violeta;
+      font-size: 1.8rem;
+      margin-bottom: 5px;
+    }
+
+    p {
+      color: $texto;
+      line-height: 1.8;
+      margin-top: 15px;
+    }
+  }
+
+  &__cargo {
+    display: block;
+    color: $dorado;
+    font-weight: 800;
+  }
+}
+
+// TRAYECTORIA DEPORTIVA
+.trayectoria {
+  margin-top: 55px;
+
+  > h3 {
+    color: $violeta;
+    text-align: center;
+    font-size: 1.7rem;
+    margin-bottom: 25px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+.trayectoria-card {
+  background: $blanco;
+  padding: 25px 18px;
+  border-radius: 14px;
+  border-bottom: 3px solid $dorado;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+
+  span {
+    color: $dorado;
+    font-weight: 800;
+    font-size: 1.3rem;
+  }
+
+  h4 {
+    color: $violeta;
+    margin: 12px 0 8px;
+    font-size: 1.05rem;
+  }
+
+  p {
+    color: $texto;
+    line-height: 1.6;
+    font-size: 0.95rem;
+  }
+}
+
+// PROPÓSITO
+.proposito {
+  padding: 65px 20px;
+  background: rgba(255, 255, 255, 0.65);
+
+  &__encabezado {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+
+    h2 {
+      color: $violeta;
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: $texto;
+      line-height: 1.8;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  &__cierre {
+    text-align: center;
+    max-width: 800px;
+    margin: 35px auto 0;
+    color: $violeta;
+    font-weight: 700;
+    line-height: 1.8;
+  }
+}
+
+.proposito-card {
+  background: $blanco;
+  padding: 30px 25px;
+  border-radius: 16px;
+  border-bottom: 4px solid $dorado;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+  text-align: center;
+
+  &__icono {
+    color: $dorado;
+    font-size: 2.2rem;
+    margin-bottom: 18px;
+  }
+
+  h3 {
+    color: $violeta;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+  }
+
+  p {
+    color: $texto;
+    line-height: 1.7;
+  }
+}
+
+// EQUIPO
+.equipo {
+  padding: 65px 20px;
+  background: transparent;
+
+  .section-title {
+    text-align: center;
+    margin-bottom: 35px;
+
+    h2 {
+      color: $violeta;
+      font-size: 2.2rem;
+    }
+
+    p {
+      color: $texto;
+      margin-top: 12px;
+    }
+  }
+
+  .equipo-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 350px);
+    justify-content: center;
+  }
+
+  .equipo-card {
+    background: $blanco;
+    padding: 35px 25px;
+    border-radius: 16px;
+    border-bottom: 4px solid $dorado;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+  }
+
+  .equipo-info {
+    h3 {
+      color: $violeta;
+      margin-bottom: 10px;
+    }
+
+    span {
+      color: $texto;
+    }
+  }
+}
+
+// CIERRE INSTITUCIONAL
+.cierre-institucional {
+  padding: 65px 20px;
+  background: $violeta;
+  text-align: center;
+
+  h2 {
+    color: $blanco;
+    font-size: 2rem;
+    margin-bottom: 18px;
+  }
+
+  p {
+    color: $blanco;
+    max-width: 750px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+  }
+
+  a {
+    display: inline-block;
+    color: $violeta;
+    background: $dorado;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: 0.3s ease;
+
+    &:hover {
+      background: $blanco;
+      transform: translateY(-3px);
+    }
+  }
+}
+
+// RESPONSIVE
+@media (max-width: 900px) {
+  .fundador__contenido {
+    grid-template-columns: 1fr;
+  }
+
+  .trayectoria__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .proposito__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .quienes-presentacion {
+    padding: 45px 15px;
+
+    h1 {
+      font-size: 2.1rem;
+    }
+
+    &__destacado {
+      font-size: 1.2rem;
+    }
+  }
+
+  .fundador__contenido {
+    padding: 18px;
+    gap: 25px;
+  }
+
+  .fundador__imagen {
+    height: 300px;
+  }
+
+  .trayectoria__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cierre-institucional h2 {
+    font-size: 1.6rem;
+  }
+}
