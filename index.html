@@ -46,9 +46,19 @@
         <a href="index.html" class="header__logo">
             <img src="assets/images/logo.jpeg" alt="Logo de S.I.S.BA.">
         </a>
+        <button
+    class="nav__toggle"
+    aria-label="Abrir menú"
+    aria-expanded="false"
+    aria-controls="menu-principal"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
 
         <nav class="nav" aria-label="Navegación principal">
-            <ul class="nav__list">
+            <ul class="nav__list" id="menu-principal">
                 <li><a href="index.html" class="nav__link nav__link--active">Inicio</a></li>
                 <li><a href="pages/quienes-somos.html" class="nav__link">Quiénes somos</a></li>
                 <li><a href="pages/programas.html" class="nav__link">Nuestros programas</a></li>
@@ -70,15 +80,7 @@
             <!-- HERO -->
 <section class="hero">
     <div class="hero__container">
-        <img
-            src="assets/images/baner.png"
-            alt="Banner institucional de S.I.S.BA."
-            class="hero__logo"
-        >
-
-        <a href="pages/quienes-somos.html" class="btn btn--primary">
-            Conocé nuestra propuesta
-        </a>
+        <img src="assets/images/baner.png" alt="Banner institucional de S.I.S.BA." class="hero__logo">
     </div>
 </section>
 
@@ -95,43 +97,166 @@
                 </div>
             </section>
 
-            <!-- PROGRAMAS -->
-            <section class="programs-preview">
-                <div class="container">
-                    <h2>Nuestros programas</h2>
+           
+<!-- NUESTROS PROGRAMAS -->
+<section class="programas-preview">
+    <div class="container">
+
+        <div class="programas-preview__encabezado">
+            <span>— Fundación S.I.S.BA.</span>
+            <h2>Nuestros programas</h2>
+            <a href="pages/programas.html">Ver todos →</a>
+        </div>
+
+        <div class="programas-preview__grid">
+
+            <!-- ACADEMIA DE BÁSQUET -->
+            <article class="programa-card">
+                <img
+                    src="assets/images/academia.jpeg"
+                    alt="Academia de Básquet S.I.S.BA."
+                    class="programa-card__imagen"
+                >
+
+                <div class="programa-card__contenido">
+                    <h3>Academia de Básquet</h3>
+                    <p>
+                        Un espacio de formación deportiva para niños y adolescentes,
+                        donde promovemos el aprendizaje, el desarrollo y los valores
+                        a través del básquet.
+                    </p>
+                    <a href="pages/programas.html">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- CAMPUS DE BÁSQUET -->
+            <article class="programa-card">
+                <img
+                    src="assets/images/campus.jpeg"
+                    alt="Campus de Básquet S.I.S.BA."
+                    class="programa-card__imagen"
+                >
+
+                <div class="programa-card__contenido">
+                    <h3>Campus de Básquet</h3>
+                    <p>
+                        Jornadas de entrenamiento y perfeccionamiento orientadas
+                        a potenciar las habilidades individuales y colectivas
+                        de los jugadores.
+                    </p>
+                    <a href="pages/programas.html">Leer más →</a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ÚLTIMAS NOTAS -->
+<section class="notas-preview">
+    <div class="container">
+
+        <!-- ENCABEZADO -->
+        <div class="notas-preview__encabezado">
+            <span>— Actualidad</span>
+            <h2>Últimas notas</h2>
+            <a href="pages/notas.html">Ver todos →</a>
+        </div>
+
+        <!-- NOTA DESTACADA -->
+        <div class="notas-preview__grid">
+
+            <article class="nota-card">
+
+                <img
+                    src="assets/images/nota-ubicacion.jpeg"
+                    alt="Firma del acuerdo por el espacio donde S.I.S.BA. desarrollará sus actividades"
+                    class="nota-card__imagen"
+                >
+
+                <div class="nota-card__contenido">
+
+                    <span class="nota-card__categoria">
+                        Institucional
+                    </span>
+
+                    <h3>
+                        S.I.S.BA. firmó el acuerdo por el espacio donde se desarrollarán sus actividades
+                    </h3>
 
                     <p>
-                        Conocé las propuestas que impulsan
-                        nuestro compromiso con el deporte y la inclusión.
+                        Un paso importante para la fundación: la firma del acuerdo
+                        que permitirá contar con un espacio para llevar adelante
+                        sus actividades deportivas y sociales, promoviendo la
+                        inclusión y el desarrollo a través del básquet.
                     </p>
 
-                    <a href="pages/programas.html" class="btn btn--secondary">
-                        Ver programas
+                    <a href="pages/notas.html">
+                        Leer más →
                     </a>
+
                 </div>
-            </section>
 
-            <!-- INVITACIÓN -->
-            <section class="join-preview">
-                <div class="container">
-                    <h2>Sumate a S.I.S.BA.</h2>
+            </article>
 
-                    <p>
-                        Queremos construir un espacio donde todos
-                        puedan encontrar su lugar a través del básquet.
-                    </p>
+        </div>
 
-                    <a href="pages/sumate.html" class="btn btn--primary">
-                        Quiero sumarme
-                    </a>
-                </div>
-            </section>
+    </div>
+</section>
+
 
         </div>
 
     </div>
 
 </main>
+
+<!-- REDES SOCIALES -->
+<section class="redes-sociales">
+    <div class="container">
+
+        <h2>Seguinos en redes sociales</h2>
+
+        <p>
+            Contenido, novedades y nuevos programas todos los días.
+        </p>
+
+        <div class="redes-sociales__enlaces">
+
+            <a
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+                class="redes-sociales__link"
+            >
+                <i class="fa-brands fa-facebook"></i>
+                Facebook
+            </a>
+
+            <a
+                href="https://www.instagram.com/fundacionsisba?cnvx=eGRldW8zamd4OHJ6"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="redes-sociales__link"
+            >
+                <i class="fa-brands fa-instagram"></i>
+                Instagram
+            </a>
+
+            <a
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+                class="redes-sociales__link"
+            >
+                <i class="fa-brands fa-linkedin"></i>
+                LinkedIn
+            </a>
+
+        </div>
+    </div>
+</section>
 
     <!-- FOOTER -->
     <footer class="footer">
@@ -157,6 +282,7 @@
     Predio del Bancario – Resistencia, Chaco
   </a>
 </div>
+
     </footer>
 
     <script src="js/main.js"></script>

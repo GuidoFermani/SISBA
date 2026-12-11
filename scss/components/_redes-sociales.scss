@@ -1,0 +1,70 @@
+
+.redes-sociales {
+  padding: 55px 20px;
+  text-align: center;
+  background: transparent;
+
+  h2 {
+    color: #70439A;
+    font-size: 2rem;
+    margin-bottom: 12px;
+  }
+
+  p {
+    color: #333333;
+    margin-bottom: 30px;
+    font-size: 1rem;
+  }
+
+  &__enlaces {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 160px;
+    padding: 15px 24px;
+    background-color: #70439A;
+    color: #ffffff;
+    border: 2px solid #D4AF37;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+
+    i {
+      color: #D4AF37;
+      font-size: 1.3rem;
+    }
+
+    &:hover {
+      background-color: #D4AF37;
+      color: #000000;
+      transform: translateY(-4px);
+
+      i {
+        color: #302044;
+      }
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .redes-sociales {
+    &__enlaces {
+      flex-direction: column;
+    }
+
+    &__link {
+      width: 100%;
+      max-width: 280px;
+    }
+  }
+}
