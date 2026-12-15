@@ -3,107 +3,373 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Únete a S.I.S.BA. y forma parte de un proyecto que promueve la inclusión social a través del básquet.">
+
+    <meta name="description" content="Sumate a S.I.S.BA. Participá de nuestros programas, colaborá como voluntario o acompañá nuestro proyecto de inclusión social a través del básquet.">
+
     <title>Sumate | S.I.S.BA.</title>
-<link rel="icon" type="image/jpeg" href="../assets/images/logo.jpeg">
+
+    <link rel="icon" type="image/jpeg" href="../assets/images/logo.jpeg">
     <link rel="stylesheet" href="../css/main.css">
+
     <link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
->
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
 </head>
 
 <body>
 
-    <header class="header">
-        <div class="header__container">
+   
+<!-- HEADER -->
+<header class="header">
 
-            <a href="../index.html" class="header__logo">
-                <img src="../assets/images/logo.jpeg" alt="Logo de S.I.S.BA.">
-            </a>
-<button
-    class="nav__toggle"
-    aria-label="Abrir menú"
-    aria-expanded="false"
-    aria-controls="menu-principal"
->
-    <span></span>
-    <span></span>
-    <span></span>
-</button>
-            <nav class="nav" aria-label="Navegación principal">
-                <ul class="nav__list" id="menu-principal">
-                    <li><a href="../index.html" class="nav__link">Inicio</a></li>
-                    <li><a href="../pages/quienes-somos.html" class="nav__link">Quiénes somos</a></li>
-                    <li><a href="../pages/programas.html" class="nav__link">Nuestros programas</a></li>
-                    <li><a href="../pages/sumate.html" class="nav__link nav__link--active">Sumate</a></li>
-                    <li><a href="../pages/contacto.html" class="nav__link">Contacto</a></li>
-                </ul>
-            </nav>
+    <!-- ANIMACIÓN DE CANCHA Y PELOTA -->
+    <section class="basketball-animation">
+        <img
+            src="../assets/images/cancha.jpeg"
+            alt=""
+            class="basketball-animation__background"
+        >
 
-        </div>
-    </header>
+        <img
+            src="../assets/images/pelota.png"
+            alt=""
+            class="basketball-animation__ball"
+        >
+    </section>
+
+    <!-- CONTENIDO DEL HEADER -->
+    <div class="header__container">
+
+        <!-- LOGO -->
+        <a href="../index.html" class="header__logo">
+            <img src="../assets/images/logo.jpeg" alt="Logo de S.I.S.BA.">
+        </a>
+
+        <!-- MENÚ HAMBURGUESA -->
+        <button
+            class="nav__toggle"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="menu-principal"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- NAVEGACIÓN -->
+        <nav class="nav" aria-label="Navegación principal">
+            <ul class="nav__list" id="menu-principal">
+
+                <li>
+                    <a href="../index.html" class="nav__link">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="quienes-somos.html" class="nav__link">
+                        Quiénes somos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="programas.html" class="nav__link">
+                        Nuestros programas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sumate.html" class="nav__link nav__link--active">
+                        Sumate
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html" class="nav__link">
+                        Contacto
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </div>
+</header>
 
     <main>
 
-        <section class="page-header">
-            <div class="container">
+        <!-- PRESENTACIÓN -->
+        <section class="sumate-hero">
+            <div class="container sumate-hero__contenido">
+
+                <span class="sumate-hero__etiqueta">
+                    <i class="fa-solid fa-basketball"></i>
+                    Sé parte de nuestro proyecto
+                </span>
+
                 <h1>Sumate a S.I.S.BA.</h1>
-                <p>Tu participación puede ayudar a construir nuevas oportunidades a través del básquet.</p>
+
+                <p>
+                    Cada persona puede aportar algo para construir
+                    nuevas oportunidades. Queremos que seas parte
+                    de un proyecto que utiliza el básquet como
+                    herramienta de inclusión, formación y desarrollo social.
+                </p>
+
+                <a href="#formas-de-sumarte" class="btn btn--primary">
+                    Descubrí cómo participar
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+
             </div>
         </section>
 
-        <section class="page-content">
+        <!-- PROPÓSITO -->
+        <section class="sumate-proposito">
             <div class="container">
 
-                <h2>Construyamos juntos un proyecto inclusivo</h2>
+                <div class="sumate-proposito__contenido">
+
+                    <span class="sumate-etiqueta">Un proyecto de todos</span>
+
+                    <h2>Construyamos oportunidades juntos</h2>
+
+                    <p>
+                        En S.I.S.BA. creemos que el deporte puede generar
+                        cambios positivos en la sociedad. A través del
+                        básquet buscamos promover espacios de encuentro,
+                        aprendizaje, participación e inclusión.
+                    </p>
+
+                    <p>
+                        Para seguir creciendo necesitamos del compromiso
+                        de deportistas, familias, profesionales, instituciones
+                        y personas que compartan nuestros valores.
+                    </p>
+
+                    <p class="sumate-proposito__destacado">
+                        Hay muchas maneras de sumarte. Lo importante
+                        es compartir el mismo objetivo: construir una
+                        comunidad con más oportunidades.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FORMAS DE SUMARSE -->
+        <section class="sumate-formas" id="formas-de-sumarte">
+            <div class="container">
+
+                <div class="sumate-titulo">
+                    <span class="sumate-etiqueta">Sé protagonista</span>
+                    <h2>¿Cómo podés sumarte?</h2>
+                    <p>
+                        Existen diferentes maneras de formar parte
+                        de S.I.S.BA. Elegí la que mejor represente
+                        tu interés y ganas de participar.
+                    </p>
+                </div>
+
+                <div class="sumate-formas__grid">
+
+                    <!-- DEPORTISTAS Y FAMILIAS -->
+                    <article class="sumate-card">
+
+                        <div class="sumate-card__icono">
+                            <i class="fa-solid fa-basketball"></i>
+                        </div>
+
+                        <h3>Deportistas y familias</h3>
+
+                        <p>
+                            Queremos que chicos, chicas y familias
+                            encuentren en el básquet un espacio para
+                            aprender, compartir y desarrollarse.
+                        </p>
+
+                        <ul>
+                            <li>Participar de nuestras actividades.</li>
+                            <li>Conocer nuestros programas deportivos.</li>
+                            <li>Compartir experiencias y aprendizajes.</li>
+                        </ul>
+
+                        <a href="programas.html" class="sumate-card__enlace">
+                            Conocé nuestros programas
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+                    <!-- PROFESORES Y VOLUNTARIOS -->
+                    <article class="sumate-card">
+
+                        <div class="sumate-card__icono">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+
+                        <h3>Profesores y voluntarios</h3>
+
+                        <p>
+                            Tu experiencia, conocimientos y compromiso
+                            pueden contribuir al crecimiento de nuestros
+                            espacios deportivos y sociales.
+                        </p>
+
+                        <ul>
+                            <li>Colaborar en actividades deportivas.</li>
+                            <li>Aportar conocimientos y experiencia.</li>
+                            <li>Participar en iniciativas comunitarias.</li>
+                        </ul>
+
+                        <a href="contacto.html" class="sumate-card__enlace">
+                            Quiero colaborar
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+                    <!-- EMPRESAS E INSTITUCIONES -->
+                    <article class="sumate-card">
+
+                        <div class="sumate-card__icono">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+
+                        <h3>Empresas e instituciones</h3>
+
+                        <p>
+                            Invitamos a organizaciones, empresas e
+                            instituciones a acompañar nuestro proyecto
+                            y generar alianzas que impulsen la inclusión.
+                        </p>
+
+                        <ul>
+                            <li>Apoyar nuestras iniciativas.</li>
+                            <li>Colaborar con recursos y materiales.</li>
+                            <li>Desarrollar alianzas institucionales.</li>
+                        </ul>
+
+                        <a href="contacto.html" class="sumate-card__enlace">
+                            Conversemos sobre una alianza
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ACOMPAÑAR EL PROYECTO -->
+        <section class="sumate-colaborar">
+            <div class="container">
+
+                <div class="sumate-colaborar__contenido">
+
+                    <div class="sumate-colaborar__texto">
+                        <span class="sumate-etiqueta">Crecer en comunidad</span>
+
+                        <h2>Tu colaboración también hace la diferencia</h2>
+
+                        <p>
+                            Cada aporte puede ayudar a fortalecer nuestras
+                            actividades y acompañar el desarrollo de la
+                            fundación.
+                        </p>
+
+                        <p>
+                            Podés colaborar con materiales deportivos,
+                            equipamiento, recursos, apoyo económico o
+                            propuestas de trabajo conjunto.
+                        </p>
+
+                        <p>
+                            Si representás una empresa, institución o
+                            simplemente querés conocer cómo ayudar,
+                            estamos abiertos a escuchar tu propuesta.
+                        </p>
+
+                        <a href="contacto.html" class="btn btn--primary">
+                            Quiero colaborar
+                        </a>
+                    </div>
+
+                    <div class="sumate-colaborar__visual">
+                        <i class="fa-solid fa-people-carry-box"></i>
+                        <span>Juntos llegamos más lejos</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CIERRE -->
+        <section class="sumate-cierre">
+            <div class="container">
+
+                <span class="sumate-etiqueta">S.I.S.BA.</span>
+
+                <h2>El básquet nos une. La inclusión nos impulsa.</h2>
 
                 <p>
-                    S.I.S.BA. busca generar oportunidades de inclusión
-                    social a través del deporte y del básquet.
-                    Para lograrlo, creemos que la participación y el
-                    compromiso de la comunidad son fundamentales.
+                    Queremos seguir construyendo espacios donde
+                    todos tengan la oportunidad de participar,
+                    aprender y crecer.
                 </p>
 
-                <p>
-                    Si te interesa conocer nuestro proyecto, colaborar
-                    o formar parte de esta iniciativa, te invitamos
-                    a ponerte en contacto con nosotros.
-                </p>
-
-                <a href="contacto.html" class="btn btn--primary">
-                    Quiero participar
+                <a
+                    href="https://wa.me/5493624020155"
+                    class="btn btn--primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Contactanos por WhatsApp
                 </a>
 
             </div>
         </section>
 
     </main>
-<!-- REDES SOCIALES -->
-<section class="redes-sociales">
-    <div class="container">
-        <h2>Seguinos en redes sociales</h2>
-        <p>Contenido, novedades y nuevos programas todos los días.</p>
 
-        <div class="redes-sociales__enlaces">
-            <a href="" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
-                <i class="fa-brands fa-facebook"></i>
-                Facebook
-            </a>
+    <!-- REDES SOCIALES -->
+    <section class="redes-sociales">
+        <div class="container">
 
-            <a href="https://www.instagram.com/fundacionsisba?cnvx=eGRldW8zamd4OHJ6" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
-                <i class="fa-brands fa-instagram"></i>
-                Instagram
-            </a>
+            <h2>Seguinos en redes sociales</h2>
 
-            <a href="" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
-                <i class="fa-brands fa-linkedin"></i>
-                LinkedIn
-            </a>
+            <p>Contenido, novedades y nuevos programas todos los días.</p>
+
+            <div class="redes-sociales__enlaces">
+
+                <a href="" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
+                    <i class="fa-brands fa-facebook"></i>
+                    Facebook
+                </a>
+
+                <a href="https://www.instagram.com/fundacionsisba?cnvx=eGRldW8zamd4OHJ6" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
+                    <i class="fa-brands fa-instagram"></i>
+                    Instagram
+                </a>
+
+                <a href="" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn
+                </a>
+
+            </div>
         </div>
-    </div>
-</section>
+    </section>
+
+    <!-- FOOTER -->
     <footer class="footer">
+
         <div class="footer__container">
             <p>S.I.S.BA. - Sistema de Inclusión Social a través del Básquet</p>
         </div>
@@ -111,33 +377,39 @@
         <p class="footer__copyright">
             © 2026 S.I.S.BA. Todos los derechos reservados.
         </p>
-        <div class="footer-contacto">
-  <a href="mailto: fundacionsisbachaco@gmail.com">
-    <i class="fa-solid fa-envelope"></i>
-    fundacionsisbachaco@gmail.com
-  </a>
 
-  <a
-    href="https://www.google.com/maps/search/?api=1&query=Predio+del+Bancario+Resistencia+Chaco"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    <i class="fa-solid fa-location-dot"></i>
-    Predio del Bancario – Resistencia, Chaco
-  </a>
-</div>
+        <div class="footer-contacto">
+
+            <a href="mailto:fundacionsisbachaco@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                fundacionsisbachaco@gmail.com
+            </a>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Predio+del+Bancario+Resistencia+Chaco"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-solid fa-location-dot"></i>
+                Predio del Bancario – Resistencia, Chaco
+            </a>
+
+        </div>
+
     </footer>
 
     <script src="../js/main.js"></script>
-<!-- BOTÓN FLOTANTE DE WHATSAPP -->
-<a
-  href="https://wa.me/5493624020155"
-  class="whatsapp-float"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Contactar por WhatsApp"
->
-  <i class="fa-brands fa-whatsapp"></i>
-</a>
+
+    <!-- WHATSAPP -->
+    <a
+        href="https://wa.me/5493624020155"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp"
+    >
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
 </body>
 </html>

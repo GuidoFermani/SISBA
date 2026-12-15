@@ -3,41 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Contactate con S.I.S.BA. para conocer nuestro proyecto, realizar consultas o colaborar con nuestra iniciativa.">
+
+    <meta name="description" content="Contactate con S.I.S.BA. para conocer nuestro proyecto, realizar consultas o colaborar con nuestra iniciativa.">
+
     <title>Contacto | S.I.S.BA.</title>
-<link rel="icon" type="image/jpeg" href="../assets/images/logo.jpeg">
+
+    <link rel="icon" type="image/jpeg" href="../assets/images/logo.jpeg">
     <link rel="stylesheet" href="../css/main.css">
+
     <link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
->
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
 </head>
 
 <body>
 
+    <!-- HEADER -->
     <header class="header">
+
+        <!-- ANIMACIÓN DE CANCHA Y PELOTA -->
+        <section class="basketball-animation">
+            <img
+                src="../assets/images/cancha.jpeg"
+                alt=""
+                class="basketball-animation__background"
+            >
+
+            <img
+                src="../assets/images/pelota.png"
+                alt=""
+                class="basketball-animation__ball"
+            >
+        </section>
+
         <div class="header__container">
 
             <a href="../index.html" class="header__logo">
                 <img src="../assets/images/logo.jpeg" alt="Logo de S.I.S.BA.">
             </a>
-<button
-    class="nav__toggle"
-    aria-label="Abrir menú"
-    aria-expanded="false"
-    aria-controls="menu-principal"
->
-    <span></span>
-    <span></span>
-    <span></span>
-</button>
+
+            <button
+                class="nav__toggle"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
             <nav class="nav" aria-label="Navegación principal">
                 <ul class="nav__list" id="menu-principal">
-                    <li><a href="../index.html" class="nav__link">Inicio</a></li>
-                    <li><a href="../pages/quienes-somos.html" class="nav__link">Quiénes somos</a></li>
-                    <li><a href="../pages/programas.html" class="nav__link">Nuestros programas</a></li>
-                    <li><a href="../pages/sumate.html" class="nav__link">Sumate</a></li>
-                    <li><a href="../pages/contacto.html" class="nav__link nav__link--active">Contacto</a></li>
+
+                    <li>
+                        <a href="../index.html" class="nav__link">Inicio</a>
+                    </li>
+
+                    <li>
+                        <a href="quienes-somos.html" class="nav__link">Quiénes somos</a>
+                    </li>
+
+                    <li>
+                        <a href="programas.html" class="nav__link">Nuestros programas</a>
+                    </li>
+
+                    <li>
+                        <a href="sumate.html" class="nav__link">Sumate</a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html" class="nav__link nav__link--active">Contacto</a>
+                    </li>
+
                 </ul>
             </nav>
 
@@ -46,18 +85,132 @@
 
     <main>
 
-        <section class="page-header">
+        <!-- PRESENTACIÓN -->
+        <section class="contacto-hero">
             <div class="container">
-                <h1>Contacto</h1>
-                <p>Estamos para escucharte. Comunicate con S.I.S.BA.</p>
+
+                <span class="contacto-hero__etiqueta">
+                    <i class="fa-solid fa-comments"></i>
+                    Estamos para escucharte
+                </span>
+
+                <h1>Hablemos de inclusión y deporte</h1>
+
+                <p>
+                    Queremos conocer tus ideas, responder tus consultas
+                    y generar nuevas oportunidades de trabajo conjunto.
+                    En S.I.S.BA. cada vínculo es una oportunidad para crecer.
+                </p>
+
+                <a href="#contacto-formulario" class="btn btn--primary">
+                    Escribinos
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+
             </div>
         </section>
 
-        <section class="contact-section">
+        <!-- INFORMACIÓN DE CONTACTO -->
+        <section class="contacto-info">
+            <div class="container">
+
+                <div class="contacto-info__encabezado">
+                    <span class="contacto-etiqueta">Conectate con nosotros</span>
+                    <h2>Estamos cerca para acompañarte</h2>
+
+                    <p>
+                        Elegí el medio que prefieras para comunicarte
+                        con la Fundación.
+                    </p>
+                </div>
+
+                <div class="contacto-info__grid">
+
+                    <!-- WHATSAPP -->
+                    <article class="contacto-card">
+
+                        <div class="contacto-card__icono">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+
+                        <h3>WhatsApp</h3>
+
+                        <p>
+                            Escribinos directamente para realizar
+                            consultas o conocer nuestras actividades.
+                        </p>
+
+                        <a
+                            href="https://wa.me/5493624020155"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Enviar mensaje
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+                    <!-- CORREO -->
+                    <article class="contacto-card">
+
+                        <div class="contacto-card__icono">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <h3>Correo electrónico</h3>
+
+                        <p>
+                            Podés enviarnos tus consultas, propuestas
+                            o ideas para trabajar juntos.
+                        </p>
+
+                        <a href="mailto:fundacionsisbachaco@gmail.com">
+                            Enviar correo
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+                    <!-- UBICACIÓN -->
+                    <article class="contacto-card">
+
+                        <div class="contacto-card__icono">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <h3>Ubicación</h3>
+
+                        <p>
+                            Desarrollamos nuestras actividades en el
+                            Predio del Bancario, en Resistencia, Chaco.
+                        </p>
+
+                        <a
+                            href="https://www.google.com/maps/search/?api=1&query=Predio+del+Bancario+Resistencia+Chaco"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Cómo llegar
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FORMULARIO: SE CONSERVA SIN MODIFICACIONES -->
+        <section class="contact-section" id="contacto-formulario">
             <div class="container">
 
                 <div class="contact-section__intro">
-                    <h2>Hablemos de inclusión y deporte</h2>
+                    <span class="contacto-etiqueta">Dejanos tu mensaje</span>
+
+                    <h2>¿En qué podemos ayudarte?</h2>
+
                     <p>
                         Si querés conocer nuestro proyecto, realizar una consulta
                         o colaborar con S.I.S.BA., completá el siguiente formulario.
@@ -98,32 +251,65 @@
             </div>
         </section>
 
+        <!-- INVITACIÓN FINAL -->
+        <section class="contacto-cierre">
+            <div class="container">
+
+                <h2>El primer paso para construir juntos es comunicarnos.</h2>
+
+                <p>
+                    En S.I.S.BA. estamos abiertos a nuevas ideas,
+                    propuestas y personas que quieran formar parte
+                    de este proyecto.
+                </p>
+
+                <a
+                    href="https://wa.me/5493624020155"
+                    class="btn btn--primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Contactanos
+                </a>
+
+            </div>
+        </section>
+
     </main>
-<!-- REDES SOCIALES -->
-<section class="redes-sociales">
-    <div class="container">
-        <h2>Seguinos en redes sociales</h2>
-        <p>Contenido, novedades y nuevos programas todos los días.</p>
 
-        <div class="redes-sociales__enlaces">
-            <a href="" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
-                <i class="fa-brands fa-facebook"></i>
-                Facebook
-            </a>
+    <!-- REDES SOCIALES -->
+    <section class="redes-sociales">
+        <div class="container">
 
-            <a href="https://www.instagram.com/fundacionsisba?cnvx=eGRldW8zamd4OHJ6" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
-                <i class="fa-brands fa-instagram"></i>
-                Instagram
-            </a>
+            <h2>Seguinos en redes sociales</h2>
 
-            <a href="" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
-                <i class="fa-brands fa-linkedin"></i>
-                LinkedIn
-            </a>
+            <p>Contenido, novedades y nuevos programas todos los días.</p>
+
+            <div class="redes-sociales__enlaces">
+
+                <a href="" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
+                    <i class="fa-brands fa-facebook"></i>
+                    Facebook
+                </a>
+
+                <a href="https://www.instagram.com/fundacionsisba?cnvx=eGRldW8zamd4OHJ6" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
+                    <i class="fa-brands fa-instagram"></i>
+                    Instagram
+                </a>
+
+                <a href="" target="_blank" rel="noopener noreferrer" class="redes-sociales__link">
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn
+                </a>
+
+            </div>
         </div>
-    </div>
-</section>
+    </section>
+
+    <!-- FOOTER -->
     <footer class="footer">
+
         <div class="footer__container">
             <p>S.I.S.BA. - Sistema de Inclusión Social a través del Básquet</p>
         </div>
@@ -131,33 +317,39 @@
         <p class="footer__copyright">
             © 2026 S.I.S.BA. Todos los derechos reservados.
         </p>
-        <div class="footer-contacto">
-  <a href="mailto: fundacionsisbachaco@gmail.com">
-    <i class="fa-solid fa-envelope"></i>
-    fundacionsisbachaco@gmail.com
-  </a>
 
-  <a
-    href="https://www.google.com/maps/search/?api=1&query=Predio+del+Bancario+Resistencia+Chaco"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    <i class="fa-solid fa-location-dot"></i>
-    Predio del Bancario – Resistencia, Chaco
-  </a>
-</div>
+        <div class="footer-contacto">
+
+            <a href="mailto:fundacionsisbachaco@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                fundacionsisbachaco@gmail.com
+            </a>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Predio+del+Bancario+Resistencia+Chaco"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-solid fa-location-dot"></i>
+                Predio del Bancario – Resistencia, Chaco
+            </a>
+
+        </div>
+
     </footer>
 
     <script src="../js/main.js"></script>
-<!-- BOTÓN FLOTANTE DE WHATSAPP -->
-<a
-  href="https://wa.me/5493624020155"
-  class="whatsapp-float"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Contactar por WhatsApp"
->
-  <i class="fa-brands fa-whatsapp"></i>
-</a>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a
+        href="https://wa.me/5493624020155"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp"
+    >
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
 </body>
 </html>

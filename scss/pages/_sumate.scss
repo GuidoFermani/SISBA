@@ -1,0 +1,318 @@
+.sumate-hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #70439A, #49306D);
+    color: #fff;
+
+    &__contenido {
+        max-width: 850px;
+        margin: 0 auto;
+    }
+
+    &__etiqueta {
+        display: inline-block;
+        color: #D4AF37;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        font-size: clamp(2.5rem, 5vw, 4rem);
+        margin-bottom: 20px;
+        color: #fff;
+    }
+
+    p {
+        max-width: 750px;
+        margin: 0 auto 30px;
+        font-size: 1.15rem;
+        line-height: 1.8;
+        color: #fff;
+    }
+
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+    }
+}
+
+.sumate-etiqueta {
+    display: inline-block;
+    color: #F28C28;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+}
+
+.sumate-proposito {
+    padding: 75px 20px;
+    background: #fff;
+
+    &__contenido {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    h2 {
+        color: #70439A;
+        font-size: clamp(1.8rem, 3vw, 2.5rem);
+        margin-bottom: 25px;
+    }
+
+    p {
+        color: #555;
+        font-size: 1.05rem;
+        line-height: 1.8;
+        margin-bottom: 18px;
+    }
+
+    &__destacado {
+        color: #70439A !important;
+        font-weight: 700;
+        padding: 20px;
+        border-left: 4px solid #F28C28;
+        background: #f8f4fb;
+        border-radius: 8px;
+        margin-top: 25px;
+    }
+}
+
+.sumate-formas {
+    padding: 80px 20px;
+    background: linear-gradient(180deg, #f8f5fb, #fff);
+
+    .sumate-titulo {
+        max-width: 750px;
+        margin: 0 auto 45px;
+        text-align: center;
+
+        h2 {
+            color: #70439A;
+            font-size: clamp(1.9rem, 3vw, 2.6rem);
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.7;
+        }
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+        align-items: stretch;
+    }
+}
+
+.sumate-card {
+    background: #fff;
+    padding: 35px 28px;
+    border-radius: 16px;
+    border-top: 5px solid #70439A;
+    box-shadow: 0 8px 25px rgba(60, 35, 85, 0.09);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 14px 30px rgba(60, 35, 85, 0.15);
+    }
+
+    &__icono {
+        width: 65px;
+        height: 65px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f3eaf9;
+        color: #70439A;
+        border-radius: 15px;
+        font-size: 1.8rem;
+        margin-bottom: 25px;
+    }
+
+    h3 {
+        color: #70439A;
+        font-size: 1.35rem;
+        margin-bottom: 15px;
+    }
+
+    p {
+        color: #666;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+    ul {
+        padding-left: 20px;
+        margin-bottom: 25px;
+
+        li {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+    }
+
+    &__enlace {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: #70439A;
+        font-weight: 800;
+        text-decoration: none;
+        margin-top: auto;
+        transition: color 0.3s ease;
+
+        &:hover {
+            color: #F28C28;
+        }
+    }
+}
+
+.sumate-colaborar {
+    padding: 85px 20px;
+    background: #fff;
+
+    &__contenido {
+        max-width: 1050px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.4fr 0.8fr;
+        gap: 50px;
+        align-items: center;
+    }
+
+    h2 {
+        color: #70439A;
+        font-size: clamp(1.8rem, 3vw, 2.5rem);
+        margin-bottom: 20px;
+    }
+
+    p {
+        color: #555;
+        line-height: 1.8;
+        margin-bottom: 15px;
+    }
+
+    &__texto {
+        .btn {
+            display: inline-flex;
+            margin-top: 15px;
+            text-decoration: none;
+        }
+    }
+
+    &__visual {
+        min-height: 280px;
+        padding: 30px;
+        border-radius: 20px;
+        background: linear-gradient(145deg, #70439A, #49306D);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 20px;
+        color: #fff;
+
+        i {
+            font-size: 5rem;
+            color: #D4AF37;
+        }
+
+        span {
+            font-size: 1.2rem;
+            font-weight: 800;
+        }
+    }
+}
+
+.sumate-cierre {
+    padding: 75px 20px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(135deg, #49306D, #70439A);
+
+    .sumate-etiqueta {
+        color: #D4AF37;
+    }
+
+    h2 {
+        max-width: 850px;
+        margin: 0 auto 20px;
+        color: #fff;
+        font-size: clamp(1.8rem, 3vw, 2.7rem);
+    }
+
+    p {
+        max-width: 700px;
+        margin: 0 auto 30px;
+        color: #fff;
+        line-height: 1.8;
+    }
+
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .sumate-formas {
+        &__grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .sumate-hero {
+        padding: 70px 20px;
+    }
+
+    .sumate-proposito,
+    .sumate-formas,
+    .sumate-colaborar {
+        padding: 55px 18px;
+    }
+
+    .sumate-formas {
+        &__grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .sumate-card {
+        padding: 30px 24px;
+    }
+
+    .sumate-colaborar {
+        &__contenido {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        &__visual {
+            min-height: 220px;
+        }
+    }
+
+    .sumate-cierre {
+        padding: 60px 20px;
+    }
+}
