@@ -815,41 +815,23 @@ section {
   border-radius: 50%;
   margin: 0 auto;
 }
-
-h1 {
+.hero h1 {
   font-size: 3rem;
   margin-bottom: 25px;
 }
-
-p {
+.hero p {
   font-size: 1.25rem;
   margin-bottom: 30px;
 }
-
-.btn {
+.hero .btn {
   background-color: #F28C28;
   color: #111111;
 }
-.btn:hover {
+.hero .btn:hover {
   transform: translateY(-3px);
   opacity: 0.9;
 }
 
-@media (max-width: 576px) {
-  .hero {
-    min-height: 400px;
-  }
-  .hero__logo {
-    width: 300px;
-    height: 300px;
-  }
-  .hero h1 {
-    font-size: 2rem;
-  }
-  .hero p {
-    font-size: 1rem;
-  }
-}
 .presentation {
   background-color: transparent;
   text-align: center;
@@ -903,6 +885,155 @@ p {
   font-size: 1.1rem;
 }
 
+.evento-verano {
+  padding: 75px 20px;
+  background: linear-gradient(135deg, #2b123c, #70439A);
+}
+.evento-verano__container {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 45px;
+  align-items: center;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 22px;
+  border-bottom: 6px solid #D4AF37;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+.evento-verano__imagen {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+.evento-verano__imagen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+.evento-verano__contenido {
+  text-align: left;
+}
+.evento-verano__contenido h2 {
+  color: #70439A;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin: 15px 0 8px;
+}
+.evento-verano__contenido h3 {
+  color: #e87513;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 900;
+  margin-bottom: 18px;
+}
+.evento-verano__contenido > p {
+  color: #444444;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+.evento-verano__etiqueta {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background: rgba(112, 67, 154, 0.12);
+  color: #70439A;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.evento-verano__datos {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+.evento-verano__datos p {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #444444;
+  line-height: 1.6;
+}
+.evento-verano__datos i {
+  color: #70439A;
+  font-size: 1.2rem;
+  margin-top: 3px;
+}
+.evento-verano__aviso {
+  padding: 13px 16px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  background: #fff0df;
+  color: #bd5100;
+  font-weight: 800;
+  text-align: center;
+}
+.evento-verano__aviso i {
+  margin-right: 6px;
+}
+.evento-verano__boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 28px;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #f28c28, #e76c0b);
+  color: #ffffff;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(242, 140, 40, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.evento-verano__boton:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(242, 140, 40, 0.45);
+}
+.evento-verano__nota {
+  display: block;
+  margin-top: 13px;
+  color: #777777;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 850px) {
+  .evento-verano {
+    padding: 50px 15px;
+  }
+  .evento-verano__container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 22px;
+  }
+  .evento-verano__imagen {
+    max-width: 350px;
+  }
+  .evento-verano__contenido {
+    text-align: center;
+  }
+  .evento-verano__datos {
+    text-align: left;
+  }
+  .evento-verano__boton {
+    width: 100%;
+  }
+}
+@media (max-width: 576px) {
+  .hero {
+    min-height: 400px;
+  }
+  .hero__logo {
+    width: 300px;
+    height: 300px;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
 .page-header {
   background: linear-gradient(120deg, #3977A8, #70439A);
   color: #ffffff;
