@@ -1464,7 +1464,8 @@ p {
 .fundador__imagen img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  display: block;
+  object-fit: cover;
   object-position: center;
 }
 .fundador__texto h3 {
